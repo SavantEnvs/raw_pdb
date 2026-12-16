@@ -1,0 +1,299 @@
+Opening PDB file mayhem/fuzz_pdb/testsuite/lld_cpp_O2
+Version 20000404, signature 2347485311, age 1, GUID 8bebc87f-58ab-ce9d-4c4c44205044422e
+
+Running example "PDBSize"
+General
+-------
+PDB page size (block size): 4096
+PDB block count: 19
+PDB raw size: 0 MiB (0 GiB)
+
+Sizes of known streams
+----------------------
+TPI stream size: 0 KiB (0 MiB)
+DBI stream size: 0 KiB (0 MiB)
+IPI stream size: 2 KiB (0 MiB)
+Global symbol stream size: 0 KiB (0 MiB)
+Public symbol stream size: 0 KiB (0 MiB)
+Symbol record stream size: 0 KiB (0 MiB)
+
+Sizes of module streams
+-----------------------
+Module /tmp/w/b.obj (/tmp/w/b.obj) stream size: 0 KiB (0 MiB)
+Module /tmp/w/a.obj (/tmp/w/a.obj) stream size: 0 KiB (0 MiB)
+Module * Linker * () stream size: 0 KiB (0 MiB)
+
+Sizes of 20 largest streams:
+1: 2 KiB (0 MiB) from stream IPI
+2: 0 KiB (0 MiB) from stream DBI
+3: 0 KiB (0 MiB) from stream Public
+4: 0 KiB (0 MiB) from stream TPI
+5: 0 KiB (0 MiB) from stream Global
+6: 0 KiB (0 MiB) from stream /tmp/w/b.obj
+7: 0 KiB (0 MiB) from stream /tmp/w/a.obj
+8: 0 KiB (0 MiB) from stream Symbol
+9: 0 KiB (0 MiB) from stream * Linker *
+
+Raw sizes of all streams
+------------------------
+Stream 0 size: 0 KiB (0 MiB)
+Stream 1 size: 0 KiB (0 MiB)
+Stream 2 size: 0 KiB (0 MiB)
+Stream 3 size: 0 KiB (0 MiB)
+Stream 4 size: 2 KiB (0 MiB)
+Stream 5 size: 0 KiB (0 MiB)
+Stream 6 size: 0 KiB (0 MiB)
+Stream 7 size: 0 KiB (0 MiB)
+Stream 8 size: 0 KiB (0 MiB)
+Stream 9 size: 0 KiB (0 MiB)
+Stream 10 size: 0 KiB (0 MiB)
+Stream 11 size: 0 KiB (0 MiB)
+Stream 12 size: 0 KiB (0 MiB)
+Stream 13 size: 0 KiB (0 MiB)
+Stream 14 size: 0 KiB (0 MiB)
+Stream 15 size: 0 KiB (0 MiB)
+| 
+Running example "Contributions"
+| | Reading image section stream
+| | ---> done in <t>ms
+| | Reading module info stream
+| | ---> done in <t>ms
+| | Reading section contribution stream
+| | ---> done in <t>ms
+| | Storing contributions
+| | ---> done in <t>ms (10 elements)
+| | std::sort contributions
+| | ---> done in <t>ms
+| ---> done in <t>ms
+20 largest contributions:
+1: 48 bytes from /tmp/w/a.obj
+2: 37 bytes from /tmp/w/b.obj
+3: 37 bytes from * Linker *
+4: 28 bytes from * Linker *
+5: 16 bytes from /tmp/w/a.obj
+6: 12 bytes from * Linker *
+7: 8 bytes from /tmp/w/a.obj
+8: 0 bytes from /tmp/w/b.obj
+9: 0 bytes from /tmp/w/b.obj
+10: 0 bytes from /tmp/w/a.obj
+| 
+Running example "Symbols"
+| | Reading image section stream
+| | ---> done in <t>ms
+| | Reading module info stream
+| | ---> done in <t>ms
+| | Reading symbol record stream
+| | ---> done in <t>ms
+| | Reading public symbol stream
+| | ---> done in <t>ms
+| | Storing public symbols
+| | ---> done in <t>ms (8 elements)
+| | Reading global symbol stream
+| | ---> done in <t>ms
+| | Storing global symbols
+| | ---> done in <t>ms (11 elements)
+| | Storing symbols from modules
+| | ---> done in <t>ms (3 elements)
+| ---> done in <t>ms (15 elements)
+| 
+Running example "Function symbols"
+| | Reading image section stream
+| | ---> done in <t>ms
+| | Reading module info stream
+| | ---> done in <t>ms
+| | Reading symbol record stream
+| | ---> done in <t>ms
+| | Storing function symbols from modules
+| | ---> done in <t>ms (3 elements)
+| | Reading public symbol stream
+| | ---> done in <t>ms
+| | Storing public function symbols
+| | ---> done in <t>ms (8 elements)
+| | std::sort function symbols
+| | ---> done in <t>ms
+| | Computing function symbol sizes
+| | ---> done in <t>ms (0 elements)
+| ---> done in <t>ms (5 elements)
+| 
+Running example "Function variables"
+| | Create TypeTable
+| | ---> done in <t>ms
+| | Reading image section stream
+| | ---> done in <t>ms
+| | Reading module info stream
+| | ---> done in <t>ms
+| | Reading symbol record stream
+| | ---> done in <t>ms
+| | Printing function variable records from modules
+
+S_GPROC32 Function 'cpp_entry' | RVA 0x1000
+    S_FRAMEPROC: Size 0 | Padding 0 | Padding Offset 0x0 | Callee Registers Size 0
+    S_LOCAL: 'INT' -> 'q' | Param: True | Optimized Out: False
+    S_DEFRANGE_REGISTER: Register 0x12
+    S_LOCAL: 'ns::Box<int>' -> 'b' | Param: False | Optimized Out: False
+    S_DEFRANGE_SUBFIELD_REGISTER: Register 18 | Parent offset 0x8 | Range Start 0x0 | Range Section Start 0x1 | Range Length 2
+S_END
+
+S_GPROC32 Function 'mainCRTStartup' | RVA 0x1010
+    S_FRAMEPROC: Size 0 | Padding 0 | Padding Offset 0x0 | Callee Registers Size 0
+S_END
+
+S_GPROC32 Function 'main2' | RVA 0x1020
+    S_FRAMEPROC: Size 0 | Padding 0 | Padding Offset 0x0 | Callee Registers Size 0
+S_END
+
+S_GPROC32 Function 'compute' | RVA 0x1030
+    S_FRAMEPROC: Size 0 | Padding 0 | Padding Offset 0x0 | Callee Registers Size 0
+    S_LOCAL: 'Point' -> 'p' | Param: True | Optimized Out: False
+    S_DEFRANGE_REGISTER: Register 0x14A
+    S_LOCAL: 'U' -> 'u' | Param: True | Optimized Out: False
+    S_DEFRANGE_REGISTER: Register 0x13
+    S_LOCAL: 'Color' -> 'c' | Param: True | Optimized Out: False
+    S_DEFRANGE_REGISTER: Register 0x168
+    S_LOCAL: 'INT' -> 'local' | Param: False | Optimized Out: True
+    S_CONSTANT: 'INT' -> 'i' | Value 0x0
+S_END
+
+S_GPROC32 Function 'a_main' | RVA 0x1050
+    S_FRAMEPROC: Size 0 | Padding 0 | Padding Offset 0x0 | Callee Registers Size 0
+    S_CONSTANT: 'Point' -> 'p' | Value 0x2
+    S_CONSTANT: 'U' -> 'u' | Value 0x7
+S_END
+
+| | ---> done in <t>ms (46 elements)
+| | 
+Running example "Lines"
+| | | Reading image section stream
+| | | ---> done in <t>ms
+| | | Reading module info stream
+| | | ---> done in <t>ms
+| | | Reading names stream
+| | | ---> done in <t>ms
+| | | Storing lines from modules
+| | | ---> done in <t>ms (3 elements)
+| | | std::sort sections
+| | | ---> done in <t>ms (10 elements)
+| | | 
+Running example "Function types"
+| | | | Create TypeTable
+| | | | ---> done in <t>ms
+struct ns::Box<int>
+{
+[0x8]INT v
+INT get()
+void ~Box()
+}
+enum Color
+{
+RED = 0
+GREEN = 5
+BLUE = 6
+}
+struct Point
+{
+[0x0]INT x
+[0x4]INT y
+[0x8]DOUBLE z
+}
+union U
+{
+[0x0]INT i
+[0x0]FLOAT f
+}
+| | | ---> done in <t>ms (27 elements)
+| | | 
+Running example "IPI"
+| | | | Create TypeTable
+| | | | ---> done in <t>ms
+| | | | Reading names stream
+| | | | ---> done in <t>ms
+
+ --- IPI Records ---
+
+Kind: 'LF_FUNC_ID' Size: 22 ID: 4096
+ Scope ID: 0
+ Type: 'INT (*)(INT)'
+ Name: 'cpp_entry'
+
+Kind: 'LF_STRING_ID' Size: 22 ID: 4097
+ Substring ID: 0
+ Name: '/tmp/w/b.cpp'
+
+Kind: 'LF_UDT_SRC_LINE' Size: 14 ID: 4098
+ Type: 'ns::Box<int>'
+ Source Path: /tmp/w/b.cpp
+ Line: 1
+
+Kind: 'LF_FUNC_ID' Size: 26 ID: 4099
+ Scope ID: 0
+ Type: 'INT (*)()'
+ Name: 'mainCRTStartup'
+
+Kind: 'LF_FUNC_ID' Size: 18 ID: 4100
+ Scope ID: 0
+ Type: 'INT (*)()'
+ Name: 'main2'
+
+Kind: 'LF_STRING_ID' Size: 14 ID: 4101
+ Substring ID: 0
+ Name: '/tmp/w'
+
+Kind: 'LF_STRING_ID' Size: 14 ID: 4102
+ Substring ID: 0
+ Name: 'b.cpp'
+
+Kind: 'LF_STRING_ID' Size: 10 ID: 4103
+ Substring ID: 0
+ Name: ''
+
+Kind: 'LF_STRING_ID' Size: 34 ID: 4104
+ Substring ID: 0
+ Name: '/usr/lib/llvm-19/bin/clang'
+
+Kind: 'LF_STRING_ID' Size: 970 ID: 4105
+ Substring ID: 0
+ Name: '"-cc1" "-triple" "x86_64-pc-windows-msvc19.33.0" "-emit-obj" "-mincremental-linker-compatible" "-disable-free" "-clear-ast-before-backend" "-disable-llvm-verifier" "-discard-value-names" "-mrelocation-model" "pic" "-pic-level" "2" "-mframe-pointer=none" "-relaxed-aliasing" "-fmath-errno" "-ffp-contract=on" "-fno-rounding-math" "-mconstructor-aliases" "-funwind-tables=2" "-D_HAS_STATIC_RTTI=0" "-target-cpu" "x86-64" "-tune-cpu" "generic" "-gno-column-info" "-gcodeview" "-debug-info-kind=constructor" "-fdebug-compilation-dir=/tmp/w" "-fcoverage-compilation-dir=/tmp/w" "-resource-dir" "/usr/lib/llvm-19/lib/clang/19" "-internal-isystem" "/usr/lib/llvm-19/lib/clang/19/include" "-O2" "-fdeprecated-macro" "-ferror-limit" "19" "-fno-rtti" "-fno-use-cxa-atexit" "-fms-extensions" "-fms-compatibility" "-fms-compatibility-version=19.33" "-std=c++14" "-fskip-odr-check-in-gmf" "-fdelayed-template-parsing" "-vectorize-loops" "-vectorize-slp" "-faddrsig" "-x" "c++"'
+
+Kind: 'LF_BUILDINFO' Size: 26 ID: 4106
+Strings: '/tmp/w', '/usr/lib/llvm-19/bin/clang', 'b.cpp', '', '"-cc1" "-triple" "x86_64-pc-windows-msvc19.33.0" "-emit-obj" "-mincremental-linker-compatible" "-disable-free" "-clear-ast-before-backend" "-disable-llvm-verifier" "-discard-value-names" "-mrelocation-model" "pic" "-pic-level" "2" "-mframe-pointer=none" "-relaxed-aliasing" "-fmath-errno" "-ffp-contract=on" "-fno-rounding-math" "-mconstructor-aliases" "-funwind-tables=2" "-D_HAS_STATIC_RTTI=0" "-target-cpu" "x86-64" "-tune-cpu" "generic" "-gno-column-info" "-gcodeview" "-debug-info-kind=constructor" "-fdebug-compilation-dir=/tmp/w" "-fcoverage-compilation-dir=/tmp/w" "-resource-dir" "/usr/lib/llvm-19/lib/clang/19" "-internal-isystem" "/usr/lib/llvm-19/lib/clang/19/include" "-O2" "-fdeprecated-macro" "-ferror-limit" "19" "-fno-rtti" "-fno-use-cxa-atexit" "-fms-extensions" "-fms-compatibility" "-fms-compatibility-version=19.33" "-std=c++14" "-fskip-odr-check-in-gmf" "-fdelayed-template-parsing" "-vectorize-loops" "-vectorize-slp" "-faddrsig" "-x" "c++"'
+
+Kind: 'LF_STRING_ID' Size: 18 ID: 4107
+ Substring ID: 0
+ Name: '/tmp/w/a.c'
+
+Kind: 'LF_UDT_SRC_LINE' Size: 14 ID: 4108
+ Type: 'Color'
+ Source Path: /tmp/w/a.c
+ Line: 3
+
+Kind: 'LF_UDT_SRC_LINE' Size: 14 ID: 4109
+ Type: 'Point'
+ Source Path: /tmp/w/a.c
+ Line: 1
+
+Kind: 'LF_UDT_SRC_LINE' Size: 14 ID: 4110
+ Type: 'U'
+ Source Path: /tmp/w/a.c
+ Line: 2
+
+Kind: 'LF_FUNC_ID' Size: 18 ID: 4111
+ Scope ID: 0
+ Type: 'INT (*)(Point*, U, Color)'
+ Name: 'compute'
+
+Kind: 'LF_FUNC_ID' Size: 18 ID: 4112
+ Scope ID: 0
+ Type: 'INT (*)()'
+ Name: 'a_main'
+
+Kind: 'LF_STRING_ID' Size: 10 ID: 4113
+ Substring ID: 0
+ Name: 'a.c'
+
+Kind: 'LF_STRING_ID' Size: 902 ID: 4114
+ Substring ID: 0
+ Name: '"-cc1" "-triple" "x86_64-pc-windows-msvc19.33.0" "-emit-obj" "-mincremental-linker-compatible" "-disable-free" "-clear-ast-before-backend" "-disable-llvm-verifier" "-discard-value-names" "-mrelocation-model" "pic" "-pic-level" "2" "-mframe-pointer=none" "-relaxed-aliasing" "-fmath-errno" "-ffp-contract=on" "-fno-rounding-math" "-mconstructor-aliases" "-funwind-tables=2" "-target-cpu" "x86-64" "-tune-cpu" "generic" "-gno-column-info" "-gcodeview" "-debug-info-kind=constructor" "-fdebug-compilation-dir=/tmp/w" "-fcoverage-compilation-dir=/tmp/w" "-resource-dir" "/usr/lib/llvm-19/lib/clang/19" "-internal-isystem" "/usr/lib/llvm-19/lib/clang/19/include" "-O2" "-ferror-limit" "19" "-fno-use-cxa-atexit" "-fms-extensions" "-fms-compatibility" "-fms-compatibility-version=19.33" "-fskip-odr-check-in-gmf" "-fdelayed-template-parsing" "-vectorize-loops" "-vectorize-slp" "-faddrsig" "-x" "c"'
+
+Kind: 'LF_BUILDINFO' Size: 26 ID: 4115
+Strings: '/tmp/w', '/usr/lib/llvm-19/bin/clang', 'a.c', '', '"-cc1" "-triple" "x86_64-pc-windows-msvc19.33.0" "-emit-obj" "-mincremental-linker-compatible" "-disable-free" "-clear-ast-before-backend" "-disable-llvm-verifier" "-discard-value-names" "-mrelocation-model" "pic" "-pic-level" "2" "-mframe-pointer=none" "-relaxed-aliasing" "-fmath-errno" "-ffp-contract=on" "-fno-rounding-math" "-mconstructor-aliases" "-funwind-tables=2" "-target-cpu" "x86-64" "-tune-cpu" "generic" "-gno-column-info" "-gcodeview" "-debug-info-kind=constructor" "-fdebug-compilation-dir=/tmp/w" "-fcoverage-compilation-dir=/tmp/w" "-resource-dir" "/usr/lib/llvm-19/lib/clang/19" "-internal-isystem" "/usr/lib/llvm-19/lib/clang/19/include" "-O2" "-ferror-limit" "19" "-fno-use-cxa-atexit" "-fms-extensions" "-fms-compatibility" "-fms-compatibility-version=19.33" "-fskip-odr-check-in-gmf" "-fdelayed-template-parsing" "-vectorize-loops" "-vectorize-slp" "-faddrsig" "-x" "c"'
+

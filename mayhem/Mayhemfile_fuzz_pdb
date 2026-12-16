@@ -1,0 +1,12 @@
+project: savantenvs/raw_pdb
+target: fuzz_pdb
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_pdb/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_pdb
+    libfuzzer: true
+    # Mayhem truncates test cases to 8192 bytes by default; a PDB is a whole MSF file (the seeds are
+    # 72-76 KiB), so a truncated one fails ValidateFile and the run covers ~8 edges.
+    max_length: 131072
+    timeout: 10
